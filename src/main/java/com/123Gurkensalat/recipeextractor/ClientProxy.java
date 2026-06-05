@@ -1,4 +1,4 @@
-package com.myname.mymodid;
+package com.123Gurkensalat.recipeextractor;
 
 public class ClientProxy extends CommonProxy {
 
